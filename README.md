@@ -4,7 +4,7 @@
 
 ## Ukrainian specimen
 
-![Three lines from plays by Лесь Подерв’янський, set in Naranja Condensed UA](ukrainian/phrases.png)
+![Three lines from plays by Лесь Подерв’янський, set in Bebas UA](ukrainian/phrases.png)
 
 <details>
 <summary>Read the quotes and sources · Цитати й джерела</summary>
