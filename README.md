@@ -2,6 +2,19 @@
 
 **[Naranja Condensed UA](ukrainian/)** is the Ukrainian extension of **Bebas Neue Regular v2.000**. That folder contains the [desktop and web fonts](ukrainian/fonts/), specimen, licence, and reproducible build.
 
+## Ukrainian specimen
+
+![Three lines from plays by Лесь Подерв’янський, set in Naranja Condensed UA](ukrainian/phrases.png)
+
+<details>
+<summary>Read the quotes and sources · Цитати й джерела</summary>
+
+- [«Гамлєт»](https://sigwait.gitlab.io/les_podervyansky--plays/ch05.html): «Купатись чи не купатись? Блядські ці питання зайобують.»
+- [«Данко»](https://sigwait.gitlab.io/les_podervyansky--plays/ch01.html): «Данко! Нирки рви — вони горітимуть.»
+- [«Сноби»](https://sigwait.gitlab.io/les_podervyansky--plays/ch22.html): «Ти, Поля, сначала думай, а потом спрашуй!»
+
+</details>
+
 The original Bebas (2005) project notes from this fork’s parent follow below. They describe a different font, not the base of Naranja Condensed UA.
 
 ## Bebas (2005): A display font

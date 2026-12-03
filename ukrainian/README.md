@@ -4,6 +4,8 @@ An all-caps Ukrainian extension of **Bebas Neue Regular v2.000 (2018)**. It reta
 
 ![Naranja Condensed UA specimen, showing the Ukrainian alphabet and mixed Latin and Ukrainian text](specimen.png)
 
+See the [Ukrainian quote specimen](../README.md#ukrainian-specimen) for lines from plays by Лесь Подерв’янський.
+
 | Format | Use |
 | --- | --- |
 | [TTF](fonts/NaranjaCondensedUA-Regular.ttf) | Desktop installation and print |

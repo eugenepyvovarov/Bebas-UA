@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="uk">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лесь Подерв’янський · Naranja Condensed UA</title>
+<style>
+@font-face {
+  font-family: "Naranja Condensed UA";
+  src: url("fonts/NaranjaCondensedUA-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+:root { --ink: #38291e; --paper: #fff3e1; --orange: #ffb55d; --rule: #a99078; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.4 system-ui, sans-serif; }
+main { max-inline-size: 64rem; margin-inline: auto; }
+.marquee, .line, .credits { padding-inline: clamp(1.25rem, 5vw, 3.25rem); }
+.marquee { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1.5rem; padding-block: .85rem; background: var(--ink); color: var(--paper); }
+.marquee p { margin: 0; font-size: clamp(.85rem, 1.8vw, 1.0625rem); font-weight: 650; }
+.line { margin: 0; padding-block: clamp(1.15rem, 3.1vw, 2rem); }
+.lead { background: var(--orange); }
+.line + .line:not(.lead + .line) { border-block-start: 1px solid var(--rule); }
+.line figcaption { margin-block-end: .375rem; font-size: clamp(.8rem, 1.8vw, 1.0625rem); font-weight: 650; }
+.line a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+.line a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+blockquote { margin: 0; font: 400 clamp(2.15rem, 5.65vw, 3.65rem)/1.07 "Naranja Condensed UA", sans-serif; }
+.lead blockquote { font-size: clamp(2.75rem, 7.7vw, 5rem); }
+.lead blockquote span { display: block; font-size: .73em; }
+.credits { margin: 0; border-block-start: 1px solid var(--rule); padding-block: .75rem; font-size: .875rem; }
+</style>
+<main>
+  <header class="marquee">
+    <p lang="en">Naranja Condensed UA</p>
+    <p>Лесь Подерв’янський</p>
+  </header>
+  <figure class="line lead">
+    <figcaption><a href="https://sigwait.gitlab.io/les_podervyansky--plays/ch05.html">«Гамлєт»</a></figcaption>
+    <blockquote cite="https://sigwait.gitlab.io/les_podervyansky--plays/ch05.html">Купатись чи не купатись? <span>Блядські ці питання зайобують.</span></blockquote>
+  </figure>
+  <figure class="line">
+    <figcaption><a href="https://sigwait.gitlab.io/les_podervyansky--plays/ch01.html">«Данко»</a></figcaption>
+    <blockquote cite="https://sigwait.gitlab.io/les_podervyansky--plays/ch01.html">Данко! Нирки рви — вони горітимуть.</blockquote>
+  </figure>
+  <figure class="line">
+    <figcaption><a href="https://sigwait.gitlab.io/les_podervyansky--plays/ch22.html">«Сноби»</a></figcaption>
+    <blockquote cite="https://sigwait.gitlab.io/les_podervyansky--plays/ch22.html">Ти, Поля, сначала думай, а потом спрашуй!</blockquote>
+  </figure>
+  <p class="credits" lang="en">Ukrainian display specimen · Bebas Neue v2.000</p>
+</main>
+</html>
