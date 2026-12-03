@@ -1,7 +1,10 @@
-# Bebas
+# Bebas-UA
 
+**[Naranja Condensed UA](ukrainian/)** is the Ukrainian extension of **Bebas Neue Regular v2.000**. That folder contains the [desktop and web fonts](ukrainian/fonts/), specimen, licence, and reproducible build.
 
-## A dispay font
+The original Bebas (2005) project notes from this fork’s parent follow below. They describe a different font, not the base of Naranja Condensed UA.
+
+## Bebas (2005): A display font
 Bebas is a free display font for headline, caption, and titling designed by [Ryoichi Tsunekawa](http://dharmatype.com).   
 [http://bebasfont.com](http://bebasfont.com)  
 

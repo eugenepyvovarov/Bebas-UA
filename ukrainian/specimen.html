@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naranja Condensed UA — specimen</title>
+<style>
+@font-face {
+  font-family: "Naranja Condensed UA";
+  src: url("fonts/NaranjaCondensedUA-Regular.woff2") format("woff2");
+  font-display: swap;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: #38291e; background: #fff0da; font: 1rem/1.5 system-ui, sans-serif; }
+main { max-inline-size: 64rem; margin-inline: auto; padding: clamp(1.25rem, 5vw, 4rem); }
+h1, .display { font: 400 clamp(2.5rem, 7vw, 5rem)/1.12 "Naranja Condensed UA", sans-serif; margin: 0; }
+.rule { border-block-start: 1px solid #aa9787; margin-block-start: 1.5rem; padding-block-start: 1rem; }
+.alphabet { font-size: clamp(1.625rem, 3.8vw, 2.625rem); line-height: 1.35; }
+.section-label { margin: 0 0 .45rem; font-size: .875rem; }
+</style>
+<main>
+  <h1>Naranja Condensed UA</h1>
+  <p>Bebas Neue v2.000 · Ukrainian Cyrillic extension · Regular</p>
+  <section class="rule" lang="uk" aria-label="Приклади українською">
+    <p class="display">Київ, Україна<br>Єдність, ґанок і їжак</p>
+  </section>
+  <section class="rule" lang="uk" aria-label="Українська абетка">
+    <p class="section-label">Українська абетка</p>
+    <p class="display alphabet">А Б В Г Ґ Д Е Є Ж З И І Ї Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ь Ю Я</p>
+  </section>
+  <section class="rule" aria-label="Mixed Latin and Cyrillic sample">
+    <p class="display alphabet">Coco Choco · <span lang="uk">Санді в апельсиновій шкірці</span> · 1,99&nbsp;€</p>
+  </section>
+</main>
+</html>
